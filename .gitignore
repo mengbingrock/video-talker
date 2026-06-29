@@ -1,0 +1,9 @@
+# Cloned upstream source + downloaded weights + generated videos
+echomimic_v3/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
